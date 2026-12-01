@@ -665,7 +665,7 @@
         return;
       }
 
-      const engine = new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10547112,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
+      const engine = new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10545064,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
 
       function setBootStage(stageText, pct) {
         if (window.__gdOverlayDismissed) return;
@@ -712,7 +712,7 @@
             if (!window.__gdOverlayDismissed) {
               showError('WebGL2 startup timed out. Tap Reload or try Chrome, Edge, or Safari.');
             }
-          }, 20000);
+          }, 35000);
         }
       }, function (err) {
         showError(err && err.message ? err.message : String(err));
